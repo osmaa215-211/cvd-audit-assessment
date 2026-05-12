@@ -1,0 +1,5 @@
+library,protanopia,deuteranopia,tritanopia,achromatopsia
+Bootstrap,0.006,0.057,0.03,-0.02
+Chakra UI,-0.033,0.092,0.051,-0.062
+Fluent UI,0.031,0.003,0.051,0.024
+Material UI,-0.026,0.056,0.023,-0.026
