@@ -1,5 +1,5 @@
 ﻿/*
-capture_integration_probe.mjs
+capture_audit_components.mjs
 
 License: Apache License 2.0
 Author: Muhammad Anan Osman
