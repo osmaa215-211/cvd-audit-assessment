@@ -7,12 +7,15 @@
                         "doc":  "docs",
                         "test":  "tests"
                     },
-    "scripts":  {
-                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
-                    "capture":  "node capture/capture_components.mjs",
-                    "capture:probe":  "node capture/capture_integration_probe.mjs",
-                    "capture:audit":  "node capture/capture_audit_components.mjs"
-                },
+    "scripts": {
+    "capture": "npm run capture:scope",
+    "capture:scope": "node capture/capture_components.mjs",
+    "capture:probe": "node capture/capture_integration_probe.mjs",
+    "capture:audit": "node capture/capture_audit_components.mjs",
+    "validate:manifests": "python tests/validate_manifests.py",
+    "test": "npm run validate:manifests"
+    },
+    
     "keywords":  [
 
                  ],
