@@ -1,0 +1,14 @@
+﻿library,component_category,doc_component_name,documentation_url,reason_used_in_audit
+Bootstrap,alert,Alerts,https://getbootstrap.com/docs/5.3/components/alerts/,Contextual status feedback component; Bootstrap docs explicitly discuss colour meaning and accessibility.
+Bootstrap,button,Buttons,https://getbootstrap.com/docs/5.3/components/buttons/,Common action component with colour variants such as primary and danger.
+Bootstrap,badge,Badges,https://getbootstrap.com/docs/5.3/components/badge/,Compact status/category label component with contextual background colours.
+Material UI,alert,Alert,https://mui.com/material-ui/react-alert/,Status message component with severity colours and default iconography.
+Material UI,button,Button,https://mui.com/material-ui/react-button/,Common action component with contained colour variants.
+Material UI,chip,Chip,https://mui.com/material-ui/react-chip/,Compact tag/status component with semantic colour variants.
+Material UI,form-feedback,TextField,https://mui.com/material-ui/react-text-field/,Form validation component where error state can be communicated through helper text outline and colour.
+Fluent UI,messagebar,MessageBar,https://react.fluentui.dev/?path=/docs/components-messagebar--docs,Status message component used for error/informational feedback.
+Fluent UI,button,Button,https://react.fluentui.dev/?path=/docs/components-button--docs,Common action component with primary appearance.
+Fluent UI,badge,Badge,https://react.fluentui.dev/?path=/docs/components-badge--docs,Compact status/category label component.
+Chakra UI,alert,Alert,https://www.chakra-ui.com/docs/components/alert,Status component with status prop affecting colour and icon.
+Chakra UI,button,Button,https://www.chakra-ui.com/docs/components/button,Common action component with colorPalette and variant props.
+Chakra UI,badge,Badge,https://www.chakra-ui.com/docs/components/badge,Compact status/category component with palette and variant options.
