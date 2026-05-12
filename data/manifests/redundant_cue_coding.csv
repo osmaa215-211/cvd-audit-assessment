@@ -1,3 +1,25 @@
-﻿component_id,pair_id,meaning_depends_on_colour,redundant_text,redundant_icon,redundant_shape_or_border,notes
-bootstrap-alert-danger-default,bootstrap-alert-danger-default-text-bg,partial,yes,no,yes,Alert contains explicit text and alert role
-mui-alert-error-default,mui-alert-error-default-text-bg,partial,yes,yes,yes,MUI Alert contains text and default icon
+component_id,pair_id,meaning_depends_on_colour,redundant_text,redundant_icon,redundant_shape_or_border,notes
+bootstrap-alert-success-default,bootstrap-alert-success-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Success alert text colour against alert background
+bootstrap-alert-danger-default,bootstrap-alert-danger-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Danger alert text colour against alert background
+bootstrap-alert-warning-default,bootstrap-alert-warning-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Warning alert text colour against alert background
+bootstrap-alert-info-default,bootstrap-alert-info-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Info alert text colour against alert background
+bootstrap-button-primary-default,bootstrap-button-primary-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Primary button label colour against button fill
+bootstrap-button-danger-default,bootstrap-button-danger-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Danger button label colour against button fill
+bootstrap-badge-success-default,bootstrap-badge-success-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Success badge text colour against badge fill
+bootstrap-badge-danger-default,bootstrap-badge-danger-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Danger badge text colour against badge fill
+mui-alert-success-default,mui-alert-success-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Success alert text colour against alert background
+mui-alert-error-default,mui-alert-error-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Error alert text colour against alert background
+mui-alert-warning-default,mui-alert-warning-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Warning alert text colour against alert background
+mui-alert-info-default,mui-alert-info-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Info alert text colour against alert background
+mui-button-contained-primary-default,mui-button-contained-primary-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Primary contained button label colour against button fill
+mui-button-contained-error-default,mui-button-contained-error-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Error contained button label colour against button fill
+mui-chip-success-default,mui-chip-success-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Success chip text colour against chip fill
+mui-chip-error-default,mui-chip-error-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Error chip text colour against chip fill
+mui-textfield-error-default,mui-textfield-error-default-helper-text-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Error helper text colour against audit frame background
+mui-textfield-error-default,mui-textfield-error-default-outline-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Error outline border colour against audit frame background
+fluent-messagebar-error-default,fluent-messagebar-error-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Error message bar text colour against message bar background
+fluent-button-primary-default,fluent-button-primary-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Primary button label colour against button fill
+fluent-badge-success-filled-default,fluent-badge-success-filled-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Success badge text colour against badge fill
+chakra-alert-error-default,chakra-alert-error-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Error alert text colour against alert background
+chakra-button-red-solid-default,chakra-button-red-solid-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Red solid button label colour against button fill
+chakra-badge-green-solid-default,chakra-badge-green-solid-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Green success badge text colour against badge fill
