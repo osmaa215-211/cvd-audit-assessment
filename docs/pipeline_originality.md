@@ -287,3 +287,32 @@ This probe passed selector detection, screenshot capture, foreground-colour extr
 
 **Next steps:**
 I will promote the validated Chakra UI and Fluent UI components into the final manifest-driven `AuditGallery.tsx` page and then define their semantic colour pairs before running the full audit.
+
+---
+
+### Entry 013
+
+**Date:** 12/05/2026
+**Files changed:** `package.json`
+
+**Work completed:**
+I updated `package.json` to improve package script organisation, making the project workflow explicit and reproducible through named npm scripts:
+
+```json
+"scripts": {
+  "capture": "npm run capture:scope",
+  "capture:scope": "node capture/capture_components.mjs",
+  "capture:probe": "node capture/capture_integration_probe.mjs",
+  "capture:audit": "node capture/capture_audit_components.mjs",
+  "validate:manifests": "python tests/validate_manifests.py",
+  "test": "npm run validate:manifests"
+}
+```
+
+**Validation outcome:**
+This ensures clean subdivision of the package scripts to reflect the three stages in which this audit has been conducted, from initial component scoping to final audit.
+
+**Next steps:**
+To code the missing validation scripts (if any).
+
+---
