@@ -316,3 +316,28 @@ This ensures clean subdivision of the package scripts to reflect the three stage
 To code the missing validation scripts (if any).
 
 ---
+
+### Entry 014
+
+**Date:** 12/05/2026
+
+**Files changed:** `component-library/src/audit`, `component-library/src/pages/AuditGallery.tsx`, `data/manifests/component_manifest.csv`, `data/manifests/semantic_colour_pairs.csv`, `capture/capture_audit_components.mjs`
+
+**Work completed:**
+I promoted the validated Chakra UI and Fluent UI probe components into the final manifest-driven gallery and combined them with Bootstrap and Material UI component examples. The final audit gallery is now rendered from `auditComponents.ts`, which imports per-UI library component definitions instead of hardcoding examples in one page.
+
+**Reason for change:**
+This change separates project chronology into three stages:
+
+1. Proof-of-concept capture,
+2. Library integration validation
+3. Final audit corpus construction
+
+**Original contribution:**
+I defined a stage audit pipeline and manifest-driven component corpus for measuring perceptual fragility at the level of semantic colour pairs.
+
+**Validation:**
+The final audit capture script writes `outputs/tables/audit_component_computed_styles.csv` and final screenshot files in `outputs/captures/final-audit/`.
+
+---
+
