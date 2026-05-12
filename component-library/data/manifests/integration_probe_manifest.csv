@@ -1,0 +1,7 @@
+﻿component_id,library,component_category,variant,state,page_url,selector,purpose
+fluent-messagebar-error-default,Fluent UI,messagebar,error,default,http://localhost:5173/library-integration-probe,"[data-audit-id='fluent-messagebar-error-default']",integration probe
+fluent-button-primary-default,Fluent UI,button,primary,default,http://localhost:5173/library-integration-probe,"[data-audit-id='fluent-button-primary-default']",integration probe
+fluent-badge-success-filled-default,Fluent UI,badge,success-filled,default,http://localhost:5173/library-integration-probe,"[data-audit-id='fluent-badge-success-filled-default']",integration probe
+chakra-alert-error-default,Chakra UI,alert,error,default,http://localhost:5173/library-integration-probe,"[data-audit-id='chakra-alert-error-default']",integration probe
+chakra-button-red-solid-default,Chakra UI,button,red-solid,default,http://localhost:5173/library-integration-probe,"[data-audit-id='chakra-button-red-solid-default']",integration probe
+chakra-badge-green-solid-default,Chakra UI,badge,green-solid,default,http://localhost:5173/library-integration-probe,"[data-audit-id='chakra-badge-green-solid-default']",integration probe

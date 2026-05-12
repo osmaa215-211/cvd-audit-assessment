@@ -1,0 +1,3 @@
+﻿component_id,pair_id,meaning_depends_on_colour,redundant_text,redundant_icon,redundant_shape_or_border,notes
+bootstrap-alert-danger-default,bootstrap-alert-danger-default-text-bg,partial,yes,no,yes,Alert contains explicit text and alert role
+mui-alert-error-default,mui-alert-error-default-text-bg,partial,yes,yes,yes,MUI Alert contains text and default icon

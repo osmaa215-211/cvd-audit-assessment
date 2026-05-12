@@ -1,0 +1,24 @@
+{
+    "name":  "cvd-audit",
+    "version":  "1.0.0",
+    "description":  "This document describes a Playwright-Jupyter computational audit of colour-vision deficiency (CVD; also known as colour-blindness) perceptual risk and how it relates to accessibility of default-setting components in FOSS UI components.",
+    "main":  "index.js",
+    "directories":  {
+                        "doc":  "docs",
+                        "test":  "tests"
+                    },
+    "scripts":  {
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1",
+                    "capture":  "node capture/capture_components.mjs",
+                    "capture:probe":  "node capture/capture_integration_probe.mjs",
+                    "capture:audit":  "node capture/capture_audit_components.mjs"
+                },
+    "keywords":  [
+
+                 ],
+    "author":  "",
+    "license":  "ISC",
+    "devDependencies":  {
+                            "playwright":  "^1.59.1"
+                        }
+}

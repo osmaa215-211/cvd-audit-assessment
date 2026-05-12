@@ -1,0 +1,29 @@
+{
+    "name":  "component-library",
+    "private":  true,
+    "version":  "0.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "tsc -b \u0026\u0026 vite build",
+                    "preview":  "vite preview"
+                },
+    "dependencies":  {
+                         "@chakra-ui/react":  "^3.35.0",
+                         "@emotion/react":  "^11.14.0",
+                         "@emotion/styled":  "^11.14.1",
+                         "@fluentui/react-components":  "^9.73.8",
+                         "@mui/material":  "^9.0.1",
+                         "bootstrap":  "^5.3.8",
+                         "react":  "^19.2.6",
+                         "react-dom":  "^19.2.6",
+                         "react-router-dom":  "^7.15.0"
+                     },
+    "devDependencies":  {
+                            "@types/react":  "^19.2.14",
+                            "@types/react-dom":  "^19.2.3",
+                            "@vitejs/plugin-react":  "^6.0.1",
+                            "typescript":  "^6.0.3",
+                            "vite":  "^8.0.11"
+                        }
+}
