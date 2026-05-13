@@ -23,3 +23,7 @@ fluent-badge-success-filled-default,fluent-badge-success-filled-default-fg-bg,pa
 chakra-alert-error-default,chakra-alert-error-default-fg-bg,partial,yes,yes,yes,Manually reviewed final screenshot; semantic pair meaning: Error alert text colour against alert background
 chakra-button-red-solid-default,chakra-button-red-solid-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Red solid button label colour against button fill
 chakra-badge-green-solid-default,chakra-badge-green-solid-default-fg-bg,partial,yes,no,yes,Manually reviewed final screenshot; semantic pair meaning: Green success badge text colour against badge fill
+bootstrap-form-feedback-invalid-default,bootstrap-form-feedback-invalid-text-bg,partial,yes,no,yes,Invalid state includes visible helper text and invalid border styling.
+bootstrap-form-feedback-invalid-default,bootstrap-form-feedback-invalid-border-bg,partial,yes,no,yes,Invalid border is accompanied by feedback text.
+chakra-form-feedback-invalid-default,chakra-form-feedback-invalid-text-bg,partial,yes,no,yes,Invalid field includes visible error text and field state styling.
+fluent-form-feedback-invalid-default,fluent-form-feedback-invalid-text-bg,partial,yes,yes,yes,Fluent Field error state includes validation message and default validation icon where rendered.
