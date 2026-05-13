@@ -146,4 +146,38 @@ export const bootstrapComponents: AuditComponent[] = [
       </span>
     ),
   },
+  {
+    componentId: "bootstrap-form-feedback-invalid-default",
+    library: "Bootstrap",
+    category: "form-feedback",
+    variant: "invalid",
+    state: "default",
+    description: "Default Bootstrap invalid form feedback state.",
+    render: () => (
+      <div
+        className="mb-3"
+        data-audit-id="bootstrap-form-feedback-invalid-default"
+      >
+        <label
+          htmlFor="bootstrap-form-feedback-invalid-input"
+          className="form-label"
+        >
+          Email address
+        </label>
+        <input
+          id="bootstrap-form-feedback-invalid-input"
+          type="email"
+          className="form-control is-invalid"
+          defaultValue="invalid-email"
+          aria-describedby="bootstrap-form-feedback-invalid-text"
+        />
+        <div
+          id="bootstrap-form-feedback-invalid-text"
+          className="invalid-feedback"
+        >
+          Enter a valid email address
+        </div>
+      </div>
+    ),
+  },
 ];
