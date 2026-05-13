@@ -341,3 +341,10 @@ The final audit capture script writes `outputs/tables/audit_component_computed_s
 
 ---
 
+### Entry 015
+
+**Date:** 13/05/2026
+**Files changed:** `data/manifests/semantic-colour-pairs.csv`
+
+**Work completed:** I scoped only the Bootstrap form-feedback border row to mirror the MUI outline baseline; helper-text rows were left unscoped across libraries, also mirroring MUI. There is no numerical impact; the notebook resolves class tokens against captured descendants only, and this constitutes a cosmetic change.
+
