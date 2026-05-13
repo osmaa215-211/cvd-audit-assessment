@@ -12,9 +12,11 @@ Define Fluent components to audit
 import {
   Badge as FluentBadge,
   Button as FluentButton,
+  Field as FluentField,
+  Input as FluentInput,
   MessageBar,
   MessageBarBody,
-} from "@fluentui/react-components"; 
+} from "@fluentui/react-components";
 
 /* 
 
@@ -73,6 +75,24 @@ export const fluentComponents: AuditComponent[] = [
       >
         Success
       </FluentBadge>
+    ),
+  },
+  {
+    componentId: "fluent-form-feedback-invalid-default",
+    library: "Fluent UI",
+    category: "form-feedback",
+    variant: "invalid",
+    state: "default",
+    description: "Default Fluent UI invalid field feedback state.",
+    render: () => (
+      <FluentField
+        label="Email address"
+        validationState="error"
+        validationMessage="Enter a valid email address"
+        data-audit-id="fluent-form-feedback-invalid-default"
+      >
+        <FluentInput defaultValue="invalid-email" />
+      </FluentField>
     ),
   },
 ];
