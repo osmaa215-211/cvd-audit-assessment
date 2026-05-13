@@ -12,3 +12,6 @@ Fluent UI,badge,Badge,https://react.fluentui.dev/?path=/docs/components-badge--d
 Chakra UI,alert,Alert,https://www.chakra-ui.com/docs/components/alert,Status component with status prop affecting colour and icon.
 Chakra UI,button,Button,https://www.chakra-ui.com/docs/components/button,Common action component with colorPalette and variant props.
 Chakra UI,badge,Badge,https://www.chakra-ui.com/docs/components/badge,Compact status/category component with palette and variant options.
+Bootstrap,form-feedback,Validation,https://getbootstrap.com/docs/5.3/forms/validation/,Form validation component where invalid state can be communicated through helper text border and colour.
+Chakra UI,form-feedback,Field,https://www.chakra-ui.com/docs/components/field,Form validation component where invalid state can be communicated through error text and colour.
+Fluent UI,form-feedback,Field,https://fluent2.microsoft.design/components/web/react/core/field/usage,Form field component with validation message and error state support.
