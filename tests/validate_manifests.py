@@ -1,4 +1,4 @@
-# tests/validate_manifests.py
+﻿# tests/validate_manifests.py
 
 # License: Apache License 2.0
 # Author: Muhammad Anan Osman
@@ -60,8 +60,8 @@ assert pair_component_ids <= component_ids, 'Some semantic pairs reference compo
 assert component_ids <= style_component_ids, 'Some final components were not captured in audit_component_computed_styles.csv.'
 assert pair_ids == cue_pair_ids, 'redundant_cue_coding.csv must contain exactly one row for every semantic colour pair.'
 
-assert len(components) == 23, f'Expected 23 final components, found {len(components)}.'
-assert len(pairs) == 24, f'Expected 24 semantic colour pairs, found {len(pairs)}.'
+assert len(components) == 26, f'Expected 26 final components, found {len(components)}.'
+assert len(pairs) == 28, f'Expected 28 semantic colour pairs, found {len(pairs)}.'
 
 allowed_binary = {'yes', 'no'}
 for column in ['redundant_text', 'redundant_icon', 'redundant_shape_or_border']:

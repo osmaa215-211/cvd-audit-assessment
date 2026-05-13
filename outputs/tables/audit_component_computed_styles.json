@@ -1036,5 +1036,235 @@
       "boxShadow": "none"
     },
     "descendant_styles": []
+  },
+  {
+    "component_id": "bootstrap-form-feedback-invalid-default",
+    "library": "Bootstrap",
+    "component_category": "form-feedback",
+    "variant": "invalid",
+    "state": "default",
+    "page_url": "http://localhost:5173/audit-gallery",
+    "selector": "[data-audit-id='bootstrap-form-feedback-invalid-default']",
+    "screenshot": "outputs\\captures\\final-audit\\bootstrap-form-feedback-invalid-default.png",
+    "found": true,
+    "root_color": "rgb(36, 36, 36)",
+    "root_background_color": "rgba(0, 0, 0, 0)",
+    "root_border_color": "rgb(228, 228, 231)",
+    "root_has_usable_foreground": true,
+    "root_has_usable_background": false,
+    "descendant_count": 3,
+    "root_styles": {
+      "tag": "DIV",
+      "className": "mb-3",
+      "text": "Email addressEnter a valid email address",
+      "color": "rgb(36, 36, 36)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(228, 228, 231)",
+      "outlineColor": "rgb(36, 36, 36)",
+      "boxShadow": "none"
+    },
+    "descendant_styles": [
+      {
+        "index": 0,
+        "tag": "LABEL",
+        "className": "form-label",
+        "text": "Email address",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 1,
+        "tag": "INPUT",
+        "className": "form-control is-invalid",
+        "text": "",
+        "color": "rgb(33, 37, 41)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderColor": "rgb(220, 53, 69)",
+        "outlineColor": "rgb(33, 37, 41)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 2,
+        "tag": "DIV",
+        "className": "invalid-feedback",
+        "text": "Enter a valid email address",
+        "color": "rgb(220, 53, 69)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(220, 53, 69)",
+        "boxShadow": "none"
+      }
+    ]
+  },
+  {
+    "component_id": "chakra-form-feedback-invalid-default",
+    "library": "Chakra UI",
+    "component_category": "form-feedback",
+    "variant": "invalid",
+    "state": "default",
+    "page_url": "http://localhost:5173/audit-gallery",
+    "selector": "[data-audit-id='chakra-form-feedback-invalid-default']",
+    "screenshot": "outputs\\captures\\final-audit\\chakra-form-feedback-invalid-default.png",
+    "found": true,
+    "root_color": "rgb(36, 36, 36)",
+    "root_background_color": "rgba(0, 0, 0, 0)",
+    "root_border_color": "rgb(228, 228, 231)",
+    "root_has_usable_foreground": true,
+    "root_has_usable_background": false,
+    "descendant_count": 3,
+    "root_styles": {
+      "tag": "DIV",
+      "className": "chakra-field__root css-13f87cb",
+      "text": "Email addressEnter a valid email address",
+      "color": "rgb(36, 36, 36)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(228, 228, 231)",
+      "outlineColor": "rgb(36, 36, 36)",
+      "boxShadow": "none"
+    },
+    "descendant_styles": [
+      {
+        "index": 0,
+        "tag": "LABEL",
+        "className": "chakra-field__label css-65zcwe",
+        "text": "Email address",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 1,
+        "tag": "INPUT",
+        "className": "chakra-input css-ee9xfg",
+        "text": "",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(239, 68, 68)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 2,
+        "tag": "SPAN",
+        "className": "chakra-field__errorText css-118wl8",
+        "text": "Enter a valid email address",
+        "color": "rgb(239, 68, 68)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(239, 68, 68)",
+        "boxShadow": "none"
+      }
+    ]
+  },
+  {
+    "component_id": "fluent-form-feedback-invalid-default",
+    "library": "Fluent UI",
+    "component_category": "form-feedback",
+    "variant": "invalid",
+    "state": "default",
+    "page_url": "http://localhost:5173/audit-gallery",
+    "selector": "[data-audit-id='fluent-form-feedback-invalid-default']",
+    "screenshot": "outputs\\captures\\final-audit\\fluent-form-feedback-invalid-default.png",
+    "found": true,
+    "root_color": "rgb(36, 36, 36)",
+    "root_background_color": "rgba(0, 0, 0, 0)",
+    "root_border_color": "rgb(228, 228, 231)",
+    "root_has_usable_foreground": true,
+    "root_has_usable_background": false,
+    "descendant_count": 7,
+    "root_styles": {
+      "tag": "DIV",
+      "className": "fui-Field ___keyyzl0_1dbn5sh f13qh94s",
+      "text": "Email addressEnter a valid email address",
+      "color": "rgb(36, 36, 36)",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "borderColor": "rgb(228, 228, 231)",
+      "outlineColor": "rgb(36, 36, 36)",
+      "boxShadow": "none"
+    },
+    "descendant_styles": [
+      {
+        "index": 0,
+        "tag": "LABEL",
+        "className": "fui-Label fui-Field__label ___uxsood0_w9q9lw0 fk6fouc f19n0e5 fkhj508 f1i3iumi f6nezus f1iqmcbn fclwglc fywfov9 fyacil5",
+        "text": "Email address",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 1,
+        "tag": "SPAN",
+        "className": "fui-Input r1oeeo9n ___3k9dro0_uo2dlw0 fvcxoqz f1ub3y4t f1l4zc64 f1m52nbi f8vnjqi fz1etlk f1klwx88 f1hc16gm fs4k3qj fcee079 f1fgmyf4 fmyw78r",
+        "text": "",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderColor": "rgb(209, 52, 56)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 2,
+        "tag": "INPUT",
+        "className": "fui-Input__input r12stul0",
+        "text": "",
+        "color": "rgb(36, 36, 36)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(36, 36, 36)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 3,
+        "tag": "DIV",
+        "className": "fui-Field__validationMessage r5c4z9l ___1bt1r9m_1o0nsgy f1hcrxcs frawy03",
+        "text": "Enter a valid email address",
+        "color": "rgb(188, 47, 50)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(188, 47, 50)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 4,
+        "tag": "SPAN",
+        "className": "fui-Field__validationMessageIcon ra7h1uk ___9491ub0_l3ae5a0 f1hcrxcs",
+        "text": "",
+        "color": "rgb(188, 47, 50)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(188, 47, 50)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 5,
+        "tag": "svg",
+        "className": "[object SVGAnimatedString]",
+        "text": "",
+        "color": "rgb(188, 47, 50)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(188, 47, 50)",
+        "boxShadow": "none"
+      },
+      {
+        "index": 6,
+        "tag": "path",
+        "className": "[object SVGAnimatedString]",
+        "text": "",
+        "color": "rgb(188, 47, 50)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(228, 228, 231)",
+        "outlineColor": "rgb(188, 47, 50)",
+        "boxShadow": "none"
+      }
+    ]
   }
 ]
