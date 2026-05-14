@@ -380,5 +380,4 @@ The validator pins in `tests/validate_manifests.py` were bumped from `len(compon
 `npm run capture:audit` passed for all 26 components, including the three new form-feedback rows. `npm run validate:manifests` then passed with summary `components: 26 / semantic colour pairs: 28 / redundant cue rows: 28 / captured final style rows: 26`.
 
 **Next step:**
-Rerun `analysis/cvd_audit_analysis.ipynb` top-to-bottom and update the report wording to reference the balanced form-feedback corpus.
-
+I will rerun the audit end-to-end and then run `analysis/cvd_audit_analysis.ipynb` top-to-bottom and update the report wording to reference this change to the component corpora in my final project codebase.
