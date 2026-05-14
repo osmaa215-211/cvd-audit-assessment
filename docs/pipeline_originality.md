@@ -369,7 +369,7 @@ I consulted Bootstrap form validation documentation (`https://getbootstrap.com/d
 **Original contribution:**
 I designed and implemented the form-feedback corpus extension as a bounded, manifest-driven addition to the existing pipeline rather than a rewrite of the capture script. I then also resolved four traceability discrepancies between the implementation guide and the existing repo state:
 
-1. *Background-reference selector.* For the four new semantic colour pairs, I used `[data-audit-frame-id='<componentId>-frame']` in the `_b` column to mirror the Material UI baseline at lines 18–19 of `semantic_colour_pairs.csv`. The audit gallery automatically wraps every component in a `data-audit-frame-id` div ([`AuditGallery.tsx:47`](../component-library/src/pages/AuditGallery.tsx)), so this selector form is available without any React-layer change.
+1. *Background-reference selector.* For the four new semantic colour pairs, I used `[data-audit-frame-id='<componentId>-frame']` in the `_b` column to mirror the Material UI baseline at lines 18–19 of `semantic_colour_pairs.csv`. The audit gallery automatically wraps every component in a `data-audit-frame-id` div (../component-library/src/pages/AuditGallery.tsx), ensuring that this selector form is available without any React-layer change.
 2. *Descendant selector scoping.* Only the `bootstrap-form-feedback-invalid-border-bg` row was scoped with `[data-audit-id='…']`, mirroring the MUI outline row. Helper-text rows for Bootstrap, Chakra and Fluent were left unscoped, mirroring the MUI helper-text row. No numerical impact: the notebook resolver in `analysis/cvd_audit_analysis.ipynb` matches class tokens against captured descendants only, never against live DOM.
 3. *Notes-column convention.* The four new rows in `redundant_cue_coding.csv` use the established `Manually reviewed final screenshot; semantic pair meaning: …` prefix, preserving the per-row screenshot-review assertion already present on the 23 prior rows.
 4. *Runtime class token verification.* After capture, I confirmed via `Select-String` against `audit_component_computed_styles.json` that `chakra-field__errorText` and `validationMessage` appear in the captured `descendant_styles` for the Chakra and Fluent form-feedback components respectively, validating the provisional class selectors in `semantic_colour_pairs.csv`.
@@ -381,3 +381,25 @@ The validator pins in `tests/validate_manifests.py` were bumped from `len(compon
 
 **Next step:**
 I will rerun the audit end-to-end and then run `analysis/cvd_audit_analysis.ipynb` top-to-bottom and update the report wording to reference this change to the component corpora in my final project codebase.
+
+---
+
+### Entry 017
+
+**Date:** 14/05/2026
+**Files changed:** `scripts/archive_audit.mjs`, `scripts/reset_audit.mjs`, `package.json`
+
+**Work completed:**
+I added two repository-level utility scripts and corresponding npm script entriesm ensuring that successive final-audit runs do not silently overwrite the previous run's evidence. `scripts/archive_audit.mjs` copies the live `outputs/captures/final-audit/` directory and the `audit_component_computed_styles.{csv,json}` tables into `outputs/archive/<label>/`, writing a `run_info.txt` metadata file alongside them. `scripts/reset_audit.mjs` deletes the live screenshots and table files, ensuring that the next `npm run capture:audit` starts from a clean slate. Two new npm scripts (`archive:audit`, `reset:audit`) expose these utilities through the same `npm run` interface as the existing capture commands.
+
+**Reason for change:**
+Each `npm run capture:audit` invocation overwrote `outputs/tables/audit_component_computed_styles.csv` and the PNG directory in place. Without a reset utility, partial runs could leave stale screenshots in the capture directory; without an archive utility, project-level traceability between successive corpus extensions was lost. The two scripts together close both gaps and give the dissertation a transparent capture history.
+
+**Original contribution:**
+I designed the archive/reset workflow as additive utilities rather than modifying `capture/capture_audit_components.mjs`, preserving the capture script's single responsibility. Label validation in `archive_audit.mjs` and a refuse-to-overwrite check on existing archive folders make the snapshot operation safe to invoke repeatedly without risk to prior runs.
+
+**Validation:**
+I exercised the reset-then-recapture half of the workflow in this session: `npm run reset:audit` removed 26 screenshots and 2 table files from the live outputs, after which `npm run capture:audit` regenerated all 26 components (PASS for every component_id including the three form-feedback rows) and `npm run validate:manifests` returned the `26 / 28 / 28 / 26` summary. The archive script's full round-trip was not exercised in this session because no pre-rerun snapshot was required — the rerun reproduced the existing corpus state. Round-trip validation of `archive_audit.mjs` against the newly captured outputs is recorded as a follow-up.
+
+**Next step:**
+Run `npm run archive:audit -- 2026-05-14-form-feedback-post-rerun` once to confirm the archive script copies the newly captured outputs correctly, then commit the new scripts and the form-feedback corpus extension.

@@ -68,6 +68,7 @@ The below outputs were regenerated as part of this final audit:
 - `outputs/tables/final_summary_by_library_condition.csv`
 - `outputs/tables/final_summary_by_component.csv`
 - `outputs/tables/manual_review_priority.csv`
+- `outputs/archive/2026-05-14-form-feedback-post-rerun/` — round-trip snapshot of the 14 May rerun, used to validate `scripts/archive_audit.mjs` against real data.
 
 ## Study limitations
 
