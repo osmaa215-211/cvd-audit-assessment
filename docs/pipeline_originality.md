@@ -348,3 +348,37 @@ The final audit capture script writes `outputs/tables/audit_component_computed_s
 
 **Work completed:** I scoped only the Bootstrap form-feedback border row to mirror the MUI outline baseline; helper-text rows were left unscoped across libraries, also mirroring MUI. There is no numerical impact; the notebook resolves class tokens against captured descendants only, and this constitutes a cosmetic change.
 
+---
+
+### Entry 016
+
+**Date:** 14/05/2026
+**Files changed:** `component-library/src/audit/bootstrapComponents.tsx`, `component-library/src/audit/chakraComponents.tsx`, `component-library/src/audit/fluentComponents.tsx`, `data/manifests/component_manifest.csv`, `data/manifests/component_doc_anchors.csv`, `data/manifests/semantic_colour_pairs.csv`, `data/manifests/redundant_cue_coding.csv`, `tests/validate_manifests.py`
+
+**Work completed:**
+I extended the final audit corpus with documentation-anchored form-feedback React components for Bootstrap, Chakra UI and Fluent UI. This is to establish balance with the existing Material UI `TextField` error example so that form-validation feedback is represented evenly across all four libraries. 
+
+Each new React component uses default library styling, no custom colours, and a stable `data-audit-id` selector. Component definitions were added to the three TSX files (Bootstrap inline-class invalid feedback; Chakra `Field.Root invalid` with `Field.ErrorText`; Fluent `Field` with `validationState="error"` and `validationMessage`). The capture script was not modified; the corpus extension flows through `component_manifest.csv` as designed.
+
+**Reason for change:**
+The previous corpus contained only one form-feedback example (Material UI). Adding in balanced form-feedback rows for the other three libraries supports cross-library comparison of validation-state colour fragility without expanding scope into other categories.
+
+**Sources or tools consulted:**
+I consulted Bootstrap form validation documentation (`https://getbootstrap.com/docs/5.3/forms/validation/`), Chakra UI Field documentation (`https://www.chakra-ui.com/docs/components/field`), Fluent UI Field documentation (`https://fluent2.microsoft.design/components/web/react/core/field/usage`). Documentation URLs are recorded in `data/manifests/component_doc_anchors.csv`.
+
+**Original contribution:**
+I designed and implemented the form-feedback corpus extension as a bounded, manifest-driven addition to the existing pipeline rather than a rewrite of the capture script. I then also resolved four traceability discrepancies between the implementation guide and the existing repo state:
+
+1. *Background-reference selector.* For the four new semantic colour pairs, I used `[data-audit-frame-id='<componentId>-frame']` in the `_b` column to mirror the Material UI baseline at lines 18–19 of `semantic_colour_pairs.csv`. The audit gallery automatically wraps every component in a `data-audit-frame-id` div ([`AuditGallery.tsx:47`](../component-library/src/pages/AuditGallery.tsx)), so this selector form is available without any React-layer change.
+2. *Descendant selector scoping.* Only the `bootstrap-form-feedback-invalid-border-bg` row was scoped with `[data-audit-id='…']`, mirroring the MUI outline row. Helper-text rows for Bootstrap, Chakra and Fluent were left unscoped, mirroring the MUI helper-text row. No numerical impact: the notebook resolver in `analysis/cvd_audit_analysis.ipynb` matches class tokens against captured descendants only, never against live DOM.
+3. *Notes-column convention.* The four new rows in `redundant_cue_coding.csv` use the established `Manually reviewed final screenshot; semantic pair meaning: …` prefix, preserving the per-row screenshot-review assertion already present on the 23 prior rows.
+4. *Runtime class token verification.* After capture, I confirmed via `Select-String` against `audit_component_computed_styles.json` that `chakra-field__errorText` and `validationMessage` appear in the captured `descendant_styles` for the Chakra and Fluent form-feedback components respectively, validating the provisional class selectors in `semantic_colour_pairs.csv`.
+
+The validator pins in `tests/validate_manifests.py` were bumped from `len(components) == 23` to `26` and from `len(pairs) == 24` to `28` to reflect the intended new corpus size.
+
+**Validation:**
+`npm run capture:audit` passed for all 26 components, including the three new form-feedback rows. `npm run validate:manifests` then passed with summary `components: 26 / semantic colour pairs: 28 / redundant cue rows: 28 / captured final style rows: 26`.
+
+**Next step:**
+Rerun `analysis/cvd_audit_analysis.ipynb` top-to-bottom and update the report wording to reference the balanced form-feedback corpus.
+
