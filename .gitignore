@@ -134,3 +134,7 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Track audit archive metadata and tables, but not PNG screenshots
+!outputs/archive/
+outputs/archive/**/*.png
