@@ -121,6 +121,12 @@ Manifest validation passed:
 
 ### 4. Regenerate the Playwright final audit capture
 
+Before running this step on a clean machine, ensure that the Playwright Chromium browser has been installed:
+
+```bash
+npx playwright install chromium
+```
+
 To regenerate the Playwright audit capture, run the React app in one terminal from the repository root:
 
 ```bash
