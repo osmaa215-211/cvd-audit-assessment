@@ -138,3 +138,20 @@ dist
 # Track audit archive metadata and tables, but not PNG screenshots
 !outputs/archive/
 outputs/archive/**/*.png
+
+# dependencies
+node_modules/
+component-library/node_modules/
+
+# build outputs
+component-library/dist/
+component-library/.vite/
+dist/
+
+# notebooks
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db
