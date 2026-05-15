@@ -34,3 +34,22 @@ This proof-of-concept pipeline is considered reproducible when:
 ## Reproducibility principle
 
 Generated files should *not* be edited manually. If an output is wrong, the source manifest, component gallery or analysis code should be corrected and the output regenerated.
+
+## Final validation status
+
+The final audit has now passed the same reproducibility principle at the expanded corpus level.
+
+The below files represent the evidence:
+
+- `docs/component-library-build-log.txt` — React/TypeScript production build
+- `docs/final-audit-capture-log.txt` — Playwright final audit capture
+- `docs/manifest-test-log.txt` — manifest validation result
+- `docs/notebook-execution-log.txt` — Jupyter notebook execution through `nbconvert`
+- `analysis/cvd_audit_analysis.nbconvert.ipynb` — executed notebook output
+
+Current manifest validation summary:
+
+- Components: 26
+- Semantic colour pairs: 28
+- Redundant cue rows: 28
+- Captured final style rows: 26

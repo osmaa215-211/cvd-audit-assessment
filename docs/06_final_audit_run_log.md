@@ -70,8 +70,26 @@ The below outputs were regenerated as part of this final audit:
 - `outputs/tables/manual_review_priority.csv`
 - `outputs/archive/2026-05-14-form-feedback-post-rerun/` — round-trip snapshot of the 14 May rerun, used to validate `scripts/archive_audit.mjs` against real data.
 
+---
+
 ## Study limitations
 
 - This audit produces perceptual-risk indicators, not formal WCAG pass/fail judgements.
 - Redundant-cue coding is manually checked and thus should be described as structured manual coding.
 - The component corpus is intentionally bounded to documented default components and stable states, to ensure reproducibility of results.
+
+---
+
+## Final reproducibility rerun
+
+A final command-line reproducibility pass was completed after repository cleanup on the 15th of May 2026.
+
+The below evidence was generated accordingly:
+
+- `docs/component-library-build-log.txt`
+- `docs/manifest-test-log.txt`
+- `docs/final-audit-capture-log.txt`
+- `docs/notebook-execution-log.txt`
+- `analysis/cvd_audit_analysis.nbconvert.ipynb`
+
+The final notebook execution completed with exit code 0 and wrote `analysis/cvd_audit_analysis.nbconvert.ipynb`. A Windows ZMQ runtime warning was emitted but did not stop execution.

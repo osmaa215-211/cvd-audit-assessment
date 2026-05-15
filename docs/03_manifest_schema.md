@@ -82,3 +82,14 @@ The final processed dataset should include:
 ## Design principle
 
 The aim of this manifest system is to make every result traceable from final output back to the rendered component and semantic colour pair.
+
+## Final manifest status
+
+The final manifest system is implemented in `data/manifests/`. The validation script `tests/validate_manifests.py` checks that:
+
+- Every component manifest row has a stable component ID and selector;
+- every semantic colour pair links to a known component;
+- every semantic colour pair has corresponding redundant-cue coding;
+- and that final captured style rows match the expected component corpus.
+
+The current validation result is recorded accordingly in `docs/manifest-test-log.txt`.

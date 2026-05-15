@@ -40,10 +40,10 @@ The architecture of this study's pipeline is:
 6. To record whether each component state includes redundant non-colour cues.
 7. To export processed datasets, summary tables, figures and statistical outputs.
 
-## Planned repository structure
+## Repository structure
 
 ```
-cvd-audit/
+cvd-audit-assessment/
 |────**README.md**
 |────docs/
 |────component-library/
@@ -56,12 +56,106 @@ cvd-audit/
 
 ## Methodological position
 
-This project utilises CIEDE2000 as a perceptual-risk metric, not as a complete accessibility test. A low colour difference under simulated CVD conditions might indicate a need for closer evaluation, however formal accessibility judgement is still context-dependent, including upon the presence or absence of redundant non-colour cues.
+This project utilised CIEDE2000 as a perceptual-risk metric, not as a complete accessibility test. A low colour difference under simulated CVD conditions might indicate a need for closer evaluation, however formal accessibility judgement is still context-dependent, including upon the presence or absence of redundant non-colour cues.
 
 This pipeline is thus designed as a reproducible support tool for component-level accessibility auditing, not a replacement for human accessibility review.
 
+## Reproducing the final audit
+
+This project uses two local runtimes:
+
+1. **Node/npm** for the React component gallery and Playwright capture scripts.
+2. **Python** for manifest validation and Jupyter-based colour analysis.
+
+The local Python virtual environment folder `.venv/` is intentionally not committed. Readers should create their own environment before running validation or notebook commands.
+
+### 1. Environment setup
+
+From the repository root, create and activate a Python virtual environment.
+
+#### Windows PowerShell
+
+Run the following commands:
+```bash
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+Then install the Node dependencies:
+```bash
+npm install
+npm --prefix component-library ci
+```
+
+### 2. Build the React component gallery
+
+From the repository root, run:
+
+```bash
+npm --prefix component-library run build
+```
+
+This confirms that the React/TypeScript component gallery can be compiled successfully.
+
+### 3. Validate the audit manifests
+
+From the repository root, with the Python virtual environment activated:
+
+```bash
+npm test
+```
+
+Although this command is run through npm, it is a wrapper around the Python manifest validator:
+```bash
+python tests/validate_manifests.py
+```
+A successful validation should report:
+
+Manifest validation passed:
+- components: 26
+- semantic colour pairs: 28
+- redundant cue rows: 28
+- captured final style rows: 26
+
+### 4. Regenerate the Playwright final audit capture
+
+To regenerate the Playwright audit capture, run the React app in one terminal from the repository root:
+
+```bash
+npm --prefix component-library run dev -- --host 127.0.0.1 --port 5173 --strictPort
+```
+Then, in a second terminal, run the Playwright capture from the repository root:
+
+```bash
+npm run capture:audit
+```
+
+The capture writes screenshots and computed-style data to the `outputs/` directory.
+
+### 5. Execute the final analysis notebook
+
+From the repository root, with the Python virtual environment activated, run:
+
+```bash
+jupyter nbconvert --to notebook --execute analysis/cvd_audit_analysis.ipynb
+```
+
+This produces an executed notebook at `analysis/cvd_audit_analysis.nbconvert.ipynb`.
+
+### 6. Reproducibility evidence
+
+The final validated run is documented in:
+
+- docs/component-library-build-log.txt
+- docs/final-audit-capture-log.txt
+- docs/manifest-test-log.txt
+- docs/notebook-execution-log.txt
+- analysis/cvd_audit_analysis.nbconvert.ipynb
+
 ## Authorship and developmental process
 
-This repository will be developed incrementally via small, documented commits. Design notes, component-selection decisions, manifest schemas, validation checks and implementation changes will be recorded as the project develops.
+This repository has been developed incrementally via small, documented commits. Design notes, component-selection decisions, manifest schemas, validation checks and implementation changes were recorded as the project developed.
 
 The aim of this process is to ensure the data audit artefact(s) are transparent, reproducible and traceable from study initiation to implementation and output.

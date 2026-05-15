@@ -6,11 +6,17 @@ The purpose of this log is as a transparent record of the originality of this pr
 
 ## Authorship statement
 
-I am developing this project as my own technical artefact in fulfilment of the original contribution requirement of this Final Project module. I may consult external documentation to understand tools, libraries and APIs, but the project structure, implementation decisions, manifest schemas, analysis workflow and interpretation are my own unique work.
+I have developed this project as my own technical artefact in fulfilment of the original contribution requirement of this Final Project module. I have consulted external documentation of the UI libraries used in my project (Bootstrap, Material UI, Chakra UI and Fluent UI) to understand tools, libraries and APIs, but the project structure, implementation decisions, manifest schemas, analysis workflow and interpretation are my own unique work.
 
 Where external tools, libraries or documentation influence my implementation, I will record that in this log or in the relevant project documentation.
 
-This project will be developed via incremental commits in lieu of a single completed code dump. This is intended to maintain academic traceability from research design to implementation.
+This project has been developed via incremental commits in lieu of a single completed code dump, to maintain academic traceability from research design to implementation.
+
+## AI and external assistance disclosure
+
+I used AI assistance as a support tool for debugging, documentation planning, command-line troubleshooting, and report-structure advice. The project’s research question, audit framing, component selection rationale, manifest schema, final interpretation, and submitted code decisions remain my responsibility.
+
+Where AI assistance influenced implementation or documentation, I reviewed, tested and adapted the output before committing it. I have provided reproducibility evidence through the build logs, capture logs, manifest validation logs and executed notebook output.
 
 ## Reproducibility decisions
 
@@ -227,7 +233,7 @@ Created initial React/TypeScript component gallery using Vite. Added temporary `
 This page provides the smallest reproducible frontend slice needed to validate the pipeline before expanding the component corpus.
 
 **Sources or tools consulted:**
-I have conaulted Vite documentation for React and TypeScript project scaffolding, Bootstrap documentation for npm installation, Material UI documentation for package installation, and React Router documentation for route structure.
+I have consulted Vite documentation for React and TypeScript project scaffolding, Bootstrap documentation for npm installation, Material UI documentation for package installation, and React Router documentation for route structure.
 
 **Original contribution:**
 I have defined the proof-of-concept gallery structure and stable audit selector convention for this project's capture pipeline.
@@ -390,7 +396,7 @@ I will rerun the audit end-to-end and then run `analysis/cvd_audit_analysis.ipyn
 **Files changed:** `scripts/archive_audit.mjs`, `scripts/reset_audit.mjs`, `package.json`
 
 **Work completed:**
-I added two repository-level utility scripts and corresponding npm script entriesm ensuring that successive final-audit runs do not silently overwrite the previous run's evidence. `scripts/archive_audit.mjs` copies the live `outputs/captures/final-audit/` directory and the `audit_component_computed_styles.{csv,json}` tables into `outputs/archive/<label>/`, writing a `run_info.txt` metadata file alongside them. `scripts/reset_audit.mjs` deletes the live screenshots and table files, ensuring that the next `npm run capture:audit` starts from a clean slate. Two new npm scripts (`archive:audit`, `reset:audit`) expose these utilities through the same `npm run` interface as the existing capture commands.
+I added two repository-level utility scripts and corresponding npm script entries, ensuring that successive final-audit runs do not silently overwrite the previous run's evidence. `scripts/archive_audit.mjs` copies the live `outputs/captures/final-audit/` directory and the `audit_component_computed_styles.{csv,json}` tables into `outputs/archive/<label>/`, writing a `run_info.txt` metadata file alongside them. `scripts/reset_audit.mjs` deletes the live screenshots and table files, ensuring that the next `npm run capture:audit` starts from a clean slate. Two new npm scripts (`archive:audit`, `reset:audit`) expose these utilities through the same `npm run` interface as the existing capture commands.
 
 **Reason for change:**
 Each `npm run capture:audit` invocation overwrote `outputs/tables/audit_component_computed_styles.csv` and the PNG directory in place. Without a reset utility, partial runs could leave stale screenshots in the capture directory; without an archive utility, project-level traceability between successive corpus extensions was lost. The two scripts together close both gaps and give the dissertation a transparent capture history.
@@ -403,3 +409,23 @@ I exercised the reset-then-recapture half of the workflow in this session: `npm 
 
 **Next step:**
 Run `npm run archive:audit -- 2026-05-14-form-feedback-post-rerun` once to confirm the archive script copies the newly captured outputs correctly, then commit the new scripts and the form-feedback corpus extension.
+
+---
+
+### Entry 018
+
+**Date:** 15/05/2026  
+**Files changed:** `.gitignore`, `package.json`, `package-lock.json`, `component-library/package.json`, `component-library/package-lock.json`, `docs/*.txt`, `analysis/cvd_audit_analysis.nbconvert.ipynb`
+
+**Work completed:**  
+I performed a final reproducibility and packaging pass. This included confirming that generated dependency/build folders are not tracked by Git, adding the missing Node dependencies needed for Playwright capture, rebuilding the React component library, validating manifests, rerunning the Playwright final audit capture, and executing the Jupyter analysis notebook through `nbconvert`.
+
+**Validation:**  
+The following checks passed with exit code 0:
+
+- `npm --prefix component-library run build`
+- `npm test`
+- `npm run capture:audit`
+- `jupyter nbconvert --to notebook --execute analysis/cvd_audit_analysis.ipynb`
+
+The evidence logs are stored in `docs/`.

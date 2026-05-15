@@ -4,18 +4,21 @@
 
 This document defines the initial UI framework and component scope for the CVD automated accessibility audit.
 
-## Frameworks
+## Final implemented corpus
 
-The planned scope of this study includes the following FOSS UI frameworks:
+The final audit corpus contains:
 
-- Bootstrap
-- Material UI
-- Fluent UI
-- Chakra UI
+- 4 UI libraries: Bootstrap, Material UI, Chakra UI and Fluent UI
+- 26 rendered components
+- 28 semantic colour pairs
+- 28 redundant-cue coding rows
+- 26 final captured style rows
+
+The corpus was expanded after the proof-of-concept stage to include Chakra UI and Fluent UI, and later extended with form-feedback examples for Bootstrap, Chakra UI and Fluent UI to balance the existing Material UI form-validation example.
 
 ## Initial component categories
 
-The initial component categories include the following:
+The initial component categories included the following:
 
 - Alerts
 - Buttons
@@ -52,9 +55,29 @@ This proof-of-concept subset will include one Bootstrap alert, one Material UI a
 
 This first iteration will not include custom themes, bespoke styling overrides, live external websites, animation-dependent states, user-generated content or formal WCAG pass/fail judgements.
 
-## Final component corpus plan
+## Final corpus table
 
-The final audit corpus will be defined before audit implementation in order to avoid arbitary component selection.
+The table below records the final implemented audit corpus after the preliminary Bootstrap/Material UI scoping stage, the Chakra UI and Fluent UI integration probe, and the final form-feedback corpus extension.
+
+| Library | Component categories included | Example audited states or variants | Purpose in audit |
+|---|---|---|---|
+| Bootstrap | Alerts, buttons, badges, form validation, tabs/progress or status components | success, danger, warning, info, primary, disabled, invalid | Tests common semantic and/or status colour defaults in a widely used CSS framework. |
+| Material UI | Alerts, buttons, chips, form validation, tabs/progress or status components | success, error, warning, info, contained, disabled, selected/error | Provides a React component-library comparison point with structured component states. |
+| Chakra UI | Alerts/status components, buttons, badges/tags, form validation, selected/status components | success, error, warning, info, invalid | Extends the audit to a commonly used theme-token-based React UI library (Chakra UI). |
+| Fluent UI | Message/status components, buttons, badges/tags, field validation, selected/status components | success, danger/error, warning, info, validation error | Extends this audit to Microsoft’s Fluent UI design-system components. |
+
+The final validated corpus contains:
+
+- 26 rendered components
+- 28 semantic colour pairs
+- 28 redundant-cue coding rows
+- 26 captured final style rows
+
+Each final component is listed in `data/manifests/component_manifest.csv`, with semantic colour-pair relationships defined in `data/manifests/semantic_colour_pairs.csv` and redundant-cue coding recorded in `data/manifests/redundant_cue_coding.csv`.
+
+## Original corpus planning table
+
+The table below records the initial Bootstrap/Material UI planning stage. It was later expanded into the final four-library corpus described above, and is retained as documentation of the process followed.
 
 Each component must satisfy the below inclusion criteria:
 
@@ -62,7 +85,7 @@ Each component must satisfy the below inclusion criteria:
 2. It commonly communicates state, meaning or priority through colour
 3. It can be rendered locally in a stable, non-random state.
 4. It can be assigned a stable `data-audit-id`.
-5. It can be linked to at least 1 semantically meaningful colour pair.
+5. It can be linked to at least one semantically meaningful colour pair.
 6. Its colour meaning can be assessed for redundant non-colour cues.
 
 | Category | Bootstrap | Material UI | Notes |

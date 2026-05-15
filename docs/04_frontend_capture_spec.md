@@ -23,3 +23,9 @@ data-audit-id="library-component-variant-state"
 ```
 
 For example, a data audit of the danger variant of the default alert component in Bootstrap would be defined as `data-audit-id="bootstrap-alert-danger-default"`.
+
+## Final implementation status
+
+The final React/TypeScript component gallery is implemented accordingly in `component-library/src/pages/AuditGallery.tsx` and `component-library/src/audit/`.
+
+The final gallery uses stable `data-audit-id` selectors and renders default component states from Bootstrap, Material UI, Chakra UI and Fluent UI. The Playwright final audit capture reads the manifest and writes screenshots and computed-style data to `outputs/captures/final-audit/` and `outputs/tables/`.
