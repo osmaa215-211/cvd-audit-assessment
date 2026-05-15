@@ -1,29 +1,26 @@
 {
-    "name":  "cvd-audit",
-    "version":  "1.0.0",
-    "description":  "This document describes a Playwright-Jupyter computational audit of colour-vision deficiency (CVD; also known as colour-blindness) perceptual risk and how it relates to accessibility of default-setting components in FOSS UI components.",
-    "main":  "index.js",
-    "directories":  {
-                        "doc":  "docs",
-                        "test":  "tests"
-                    },
-    "scripts": {
-    "capture": "npm run capture:scope",
-    "capture:scope": "node capture/capture_components.mjs",
-    "capture:probe": "node capture/capture_integration_probe.mjs",
-    "capture:audit": "node capture/capture_audit_components.mjs",
-    "archive:audit": "node scripts/archive_audit.mjs",
-    "reset:audit": "node scripts/reset_audit.mjs",
-    "validate:manifests": "python tests/validate_manifests.py",
-    "test": "npm run validate:manifests"
+    "name": "cvd-audit",
+    "version": "1.0.0",
+    "description": "This document describes a Playwright-Jupyter computational audit of colour-vision deficiency (CVD; also known as colour-blindness) perceptual risk and how it relates to accessibility of default-setting components in FOSS UI components.",
+    "main": "index.js",
+    "directories": {
+        "doc": "docs",
+        "test": "tests"
     },
-    
-    "keywords":  [
-
-                 ],
-    "author":  "",
-    "license":  "ISC",
-    "devDependencies":  {
-                            "playwright":  "^1.59.1"
-                        }
+    "scripts": {
+        "capture": "npm run capture:scope",
+        "capture:scope": "node capture/capture_components.mjs",
+        "capture:probe": "node capture/capture_integration_probe.mjs",
+        "capture:audit": "node capture/capture_audit_components.mjs",
+        "archive:audit": "node scripts/archive_audit.mjs",
+        "reset:audit": "node scripts/reset_audit.mjs",
+        "validate:manifests": "python tests/validate_manifests.py",
+        "test": "npm run validate:manifests"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "playwright": "^1.60.0"
+    }
 }
