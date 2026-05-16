@@ -60,28 +60,44 @@ Planned columns:
 - `redundant_cue_summary`
 - `manual_review_notes`
 
-## Result dataset
+## Final processed dataset
 
-The final processed dataset should include:
+The final processed dataset is exported as `outputs/tables/final_audit_deltae_results.csv`.
 
-- `result_id`
+The row-level result table includes:
+
 - `pair_id`
 - `component_id`
+- `pair_type`
+- `condition`
+- `rgb_a_original`
+- `rgb_b_original`
+- `rgb_a_simulated`
+- `rgb_b_simulated`
+- `deltaE00_original`
+- `deltaE00_cvd`
+- `absolute_loss`
+- `proportional_retention`
+- `proportional_loss`
+- `meaning`
+- `meaning_depends_on_colour`
+- `redundant_text`
+- `redundant_icon`
+- `redundant_shape_or_border`
+- `notes`
 - `library`
 - `component_category`
-- `condition`
-- `deltae_original`
-- `deltae_cvd`
-- `absolute_loss`
-- `proportional_distinguishability`
-- `proportional_loss`
-- `has_redundant_cue`
-- `risk_label`
-- `manual_review_required`
+- `variant`
+- `state`
+- `library_version`
+- `page_url`
+- `selector`
+
+A separate table, `outputs/tables/manual_review_priority.csv`, is derived from this dataset, and ranks components for manual review using the worst simulated CIEDE2000 values, maximum proportional loss and mean simulated CIEDE2000 values. Fields such as `risk_label` or `manual_review_required` are thus treated as possible future reporting fields rather than columns in the primary row-level result dataset.
 
 ## Design principle
 
-The aim of this manifest system is to make every result traceable from final output back to the rendered component and semantic colour pair.
+The aim of this manifest system is to ensure that every result is traceable from final output back to the rendered component and semantic colour pair.
 
 ## Final manifest status
 
