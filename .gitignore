@@ -149,6 +149,15 @@ component-library/.vite/
 dist/
 
 # notebooks
+# Python/local environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
 
