@@ -42,16 +42,16 @@ The architecture of this study's pipeline is:
 
 ## Repository structure
 
-```
+```text
 cvd-audit-assessment/
-|────**README.md**
-|────docs/
-|────component-library/
-|────capture/
-|────data/
-|────analysis/
-|────outputs/
-|────tests/
+|-- README.md
+|-- docs/
+|-- component-library/
+|-- capture/
+|-- data/
+|-- analysis/
+|-- outputs/
+|-- tests/
 ```
 
 ## Methodological position
