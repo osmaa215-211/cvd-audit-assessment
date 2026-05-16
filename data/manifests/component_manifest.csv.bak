@@ -1,3 +1,0 @@
-﻿component_id,library,library_version,component_category,variant,state,page_url,selector,screenshot_filename,notes
-bootstrap-alert-danger-default,Bootstrap,5.3.8,alert,danger,default,http://localhost:5173/proof-of-concept,"[data-audit-id='bootstrap-alert-danger-default']",bootstrap-alert-danger-default.png,Proof-of-concept Bootstrap danger alert
-mui-alert-error-default,Material UI,9.0.1,alert,error,default,http://localhost:5173/proof-of-concept,"[data-audit-id='mui-alert-error-default']",mui-alert-error-default.png,Proof-of-concept MUI error alert
